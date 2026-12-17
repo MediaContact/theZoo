@@ -12,9 +12,12 @@ Thumbs.db
 $RECYCLE.BIN/
 Desktop.ini
 conf/eula_run.conf
+.git/
+dev_zone/
 
 # Egg
 logo/
+venv/*
 
 
 *.py[co]
@@ -32,3 +35,6 @@ develop-eggs/
 
 # Installer logs
 pip-log.txt
+
+imports/*.pyd
+imports/*.pyc
